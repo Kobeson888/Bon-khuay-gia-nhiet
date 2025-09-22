@@ -1,0 +1,29 @@
+þÿÿÿ¬###id###VisulizationRootBrowsableId###TargetIdNameDisplayName-###SearchableNonTechnicalFieldNamesOfDocument###ParentIds###ImmediateParentId###ReferenceFieldIds###ReconstitutionDataIDAssociatedCultureFieldIdAssociatedProjectVersion!AssociatedIndexDataVersionFieldId,AssociatedTechnicalFieldNamesHashCodeFieldId-AssociatedTechnicalFieldContentVersionFieldIdIndexAtomStoreAcknowledgementModelIdAcknowledgedText
+ComingText	GoingTextAcknowledgementGroupTextInvalidAttempts	ValidDaysWarningDaysGenerationsMinNumPsswd	CycleUnit	CycleTimeCommentNumber	ShortName
+LogoutTime	BackColor	GridColorEmailAddress
+ServerName
+PortNumberWindowsDomainDataType###SearchFilterIds
+LineColor1
+LineColor2OperatableAreaColor
+VisibilityAboveUpperLimitColorBackFillStyleBelowLowerLimitColorBorderBackColorBorderColor	EdgeStyleEvenRowBackColorFlashingFont	ForeColorHorizontalAlignmentLayerModeSelectBackColorSelectForeColorTextOffTextOnTextOrientationVerticalAlignmentTextFirstGradientColor
+FocusColorHorizontalPictureAlignmentMiddleGradientColorPictureAutoSizingSecondGradientColorVerticalPictureAlignmentUITypeEditorBitPosition###UpdatableParentIdTagAddressPanelInfoAcquisitionTriggerModeAcquisitionCycleConfirmationTypeCodingPlcNameControllerTagLimitHighConstantLimitHighLowConstantLimitLowHighConstantLimitLowConstant	JobNumber
+StartValueRangeFromToUITypeEditorTagExpression	FunctionsAdaptPicture
+AutoSizingPictureTransparentColorTemplate
+DataFormatFormatPatternUnit	DialColorNeedleBorderColorNeedleColorNeedleFillStyleNumberStyle
+TicksColor	TickStyleAlarmLowerLimitColorAlarmUpperLimitColorBarBackColorBarColorBarOrientationBorderBrightColor3DBorderInnerStyle3DBorderOuterStyle3DBorderShadeColor3DCaption
+LabelColorPositionFontScalePositionThumbBackColorBarEdgeStyle
+ScaleColorSegmentColoringWarningLowerLimitColorWarningUpperLimitColorCaptionColorCaptionFontCaptionTextCenterColorDangerLowerRangeColorDangerRangeColorDialFillStyleInnerDialColorNormalRangeColorPointerColorScaleLabelColorScaleLabelFontScaleTickColor	UnitColorUnitFontUnitTextWarningLowerRangeColorWarningRangeColorColor	FillStyleLineEndShapeStyle
+StartStyleStyleEndStyle
+BlinkColorFillColorModeFlipRotationGraphDirection	LineColorShowScrollbarsStatusbarBackColorStatusbarFontStatusbarFontColorToolbarAlignmentToolbarBackColorTooltipText	BeginTimeEndTime	FillColorLabel	LineStyleLineTypeLowerLimitColor
+PointColor
+PointStyle	RangeType
+SourceTypeTimeRangeBaseTrendWindowUncertainStateColorUpdateCycleXUpdateCycleYUpperLimitColorXAxisYAxisCoarseGridColorFineGridColor
+RulerColor
+RulerLayer
+RulerStyle	AlignmentScalingTypeButtonBackColorButtonBackFillStyleButtonBorderBackColorButtonBorderColorButtonEdgeStyleButtonFirstGradientColorButtonMiddleGradientColorButtonSecondGradientColorGridlineAxisGridlineColorGridlineFillColorGridlineStyleHelpTextTableBackColorTableEvenRowBackColor	TableFontTableForeColorTableGridlineColorTableHeaderBackColorTableHeaderBackFillStyleTableHeaderBorderBackColorTableHeaderBorderColorTableHeaderEdgeStyleTableHeaderFirstGradientColorTableHeaderFontTableHeaderForeColorTableHeaderMiddleGradientColorTableHeaderSecondGradientColorTimeAxisModeTimeAxisSideAuthorizationSelectionBackColorSelectionForeColorComboboxFontDataRecordNameCaptionDataRecordNrCaptionEntryNameCaption
+HeaderFontRecipeNameCaptionRecipeNrCaptionStatuslineFontTextualObjectsBorderBackColorTextualObjectsBorderColorTextualObjectsEdgeStyleValueCaptionUITypeEditorStartvalueUITypeEditorEndvalueUITypeEditorXPosStartUITypeEditorXPosEndUITypeEditorYPosStartUITypeEditorYPosEndInnerBackColorOffInnerBackColorOnSwitchOrientationPropertyNameTagValueForPropertyTagPageDatatypeValueTitleLanguageVersionConstant nameEvent classInterfaceMember_NameInterfaceMember_DatatypeInterfaceMember_ValueInterfaceMember_CommentNetwork titleLADFBD CodeAddressAddressAccessMode
+ConnectionCommonAlarmClassStationNamePartnerNameNodeNameSizeTypeCommunicationTypeTagDataTypeDefaultValueInfoTextTagAcknowledgementBitAddress
+AlarmClassPlcAcknowledgementBitAddressTriggerBitAddress	AlarmText
+TriggerTagDelayTimeUnitHysteresisMode	LimitMode
+LimitValueAlarmSourceButtonBarStyleColumnTextAckGroupColumnTextAlarmStateColumnTextAlarmTextColumnTextClassNameColumnTextDateColumnTextDeviceColumnTextDiagnosableColumnTextNumberColumnTextTime
+FilterTextSortByTimeDirectionViewTypeScrollbarBackgroundColorScrollbarForegroundColorRecipeAuthorFamilyUser-defined IDInstance DB
